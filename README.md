@@ -1,6 +1,6 @@
 # Patch-based UNet Vessel Segmentation on 7T MRA
 
-Patch-based vessel segmentation in 7T MR Angiography using a UNet architecture with PyTorch Lightning. 80×80 patches extracted from 480×640 volumes, trained for 50 epochs with mixed precision.
+Patch-based vessel segmentation in 7T MR Angiography using a UNet architecture with PyTorch Lightning. 80×80 patches extracted from 480×640 volumes, trained for 50 epochs with mixed precision. From the course Integrating AI and Medical Imaging: Foundations to Frontiers in Deep Learning
 
 ## Architecture
 
